@@ -1,8 +1,8 @@
 # Hi, I'm Vansh Mittal 👋
 
 <p align="center">
-  <b>AI / ML Developer | Generative AI | Agentic Systems | Voice AI</b><br/>
-  B.Tech CSE (Data Science), ABES Engineering College
+  <b>AI Evaluation | LLM Benchmarking | Agentic Systems | Voice AI</b><br/>
+  B.Tech CSE (Data Science), ABES Engineering College · 2027
 </p>
 
 <p align="center">
@@ -15,131 +15,107 @@
 
 ## About
 
-I'm a Computer Science undergraduate focused on building practical AI applications. I enjoy working across the ML lifecycle, from data preparation and model evaluation to LLM workflows, backend APIs, and deployment.
+I'm a Computer Science undergraduate focused on evaluating AI systems and building practical AI applications. My work includes authoring benchmark tasks, reviewing model outputs, testing LLM agents, and building evaluation pipelines for voice and retrieval-based systems.
 
-My current interests include agentic AI, RAG systems, voice AI evaluation, NLP, and computer vision.
+Current interests: LLM evaluation, benchmark design, agent reliability, speech AI, RAG, and multimodal systems.
 
-- Currently working on AI system evaluation and multimodal output validation.
-- Building projects with Python, FastAPI, LangGraph, and LLM APIs.
-- Exploring open-source Python and AI projects.
-- Portfolio: [vansh-18-portfolio.vercel.app](https://vansh-18-portfolio.vercel.app/)
+## Evaluation Experience
+
+### AI Systems Evaluation Intern · AirDawg Labs
+- Authored 19 Terminal-Bench tasks; 9 were accepted after review.
+- Built verifiable test harnesses and correctness/efficiency rubrics for agent tasks.
+- Reviewed task ambiguity, grading reliability, and shortcut solutions; tested tasks against GPT-5.6 and Claude Opus 5.
+
+### AI Evaluation Freelancer · Deccan AI
+- Completed 4 Gemini App Benchmark (GAB) evaluation tasks; all 4 were accepted after quality review.
+- Evaluated multi-turn interactions across two AI models using identical user intents.
+- Assessed instruction fulfilment, response quality, and generated artifacts against task criteria.
+
+### AI Intern · DEAL, DRDO
+- Worked on an agentic RAG pipeline for technical documentation.
+- Used hybrid retrieval with BM25 and FAISS, with LangGraph-based workflows.
 
 ---
 
 ## Featured Projects
 
 ### [VoiceCrashLab](https://github.com/vanshhh18/VoiceCrash-Lab)
-**Indic Voice Agent Testing and Evaluation**
+**Black-box testing framework for Indic voice agents**
 
-A black-box testing framework for voice agents. It generates Hinglish scenarios, creates caller audio, applies realistic audio disturbances, transcribes both caller and agent audio, and evaluates the agent's response.
-
+Generates Hinglish scenarios, applies realistic audio disturbances, tests external voice agents, and evaluates their responses.
+- Tests traffic, crowd, fan, phone-line, muffled-speech, and audio-dropout conditions.
 - Uses Gnani Timbre for speech generation and Gnani Prisma for transcription.
-- Tests noise, phone-line degradation, muffled speech, and audio dropouts.
-- Uses an LLM judge to evaluate intent, factual accuracy, clarification, hallucinations, and safety.
-- Generates suggested fixes from identified failures.
+- Uses an LLM judge to assess goal completion, key-fact accuracy, clarification, hallucination, and safety.
+- Produces failure categories, scorecards, and suggested improvements.
 
 **Stack:** Python, FastAPI, Groq, Gnani Timbre, Gnani Prisma
 
+### [Spoken-Audio Grammar Scoring Engine](https://github.com/vanshhh18/Grammar-Scoring-Engine)
+**Speech representation learning and model evaluation**
+
+Predicts grammar scores from spoken audio using frozen speech-model embeddings and a stacked ensemble.
+- Worked with 769 training clips and 216 test clips.
+- Combined 13 model/feature blocks using non-negative linear stacking.
+- Achieved 0.4735 repeated-CV RMSE and ranked 48/463 on the competition leaderboard.
+- Documented experiments that did not improve performance and the limits of the validation setup.
+
+**Stack:** Python, PyTorch, WavLM, Whisper, HuBERT, XLS-R, scikit-learn, CatBoost
+
 ### [OpsCopilot](https://github.com/vanshhh18/OpsCopilot)
-**LLM-Powered Business Operations Agent**
+**LLM agent with tool-use evaluation and human approval**
 
-A conversational operations assistant built with a LangGraph ReAct agent. It supports business queries and actions across memberships, users, bookings, and revenue.
-
-- Separates read operations from write operations.
-- Requires human approval before executing data-changing actions.
-- Includes input validation and an evaluation suite.
-- Recorded 100% intent-to-tool accuracy across 12 test queries.
+A LangGraph ReAct agent for business operations across memberships, users, bookings, and revenue.
+- Separates read operations from data-changing actions.
+- Requires human approval before executing write operations.
+- Includes input validation and adversarial edge-case tests.
+- Recorded 100% intent-to-tool accuracy across 12 test queries; also documents a validation gap found during testing.
 
 **Stack:** Python, FastAPI, LangGraph, LangChain, SQLAlchemy, SQLite, Groq
 
-### [Multi-Agent Helpdesk](https://github.com/vanshhh18/multi-agent-helpdesk)
-**NLP Ticket Classification and RAG**
+### [RAG Chatbot with Evidence Checks](https://github.com/vanshhh18/hallucination-detector-rag)
+**Document Q&A with citations and abstention**
 
-A customer support system that classifies tickets, routes them to department-specific agents, retrieves relevant knowledge, and generates responses.
+Answers questions from uploaded documents, cites supporting chunks, abstains when evidence is missing, and flags potentially unsupported or conflicting claims.
+- Includes a repeatable 13-case evaluation covering answerable, unanswerable, follow-up, conflict, and adversarial inputs.
+- Documents retrieval-threshold calibration and the limitations of heuristic evidence checks.
 
-- Trained a multi-output LinearSVC classifier on 25,000+ support tickets.
-- Achieved 97% department accuracy and 96% priority F1-score.
-- Uses LangGraph, ChromaDB, and Sentence Transformers for the RAG workflow.
-- Deployed with FastAPI and Streamlit.
+**Stack:** Python, Streamlit, FAISS, Sentence Transformers, Groq
 
-**Stack:** Python, scikit-learn, FastAPI, LangGraph, ChromaDB, Groq
+### [RecoverAI](https://github.com/vanshhh18/RecoverAI)
+**Payment failure diagnosis and revenue recovery**
 
-### [PPE Compliance Detector](https://github.com/vanshhh18/ppe-compliance-detector)
-**Computer Vision for Workplace Safety**
+Uses a classifier and adaptive policy engine to choose recovery actions, with guardrails and an audit trail.
+- Achieved 88.9% classifier accuracy on a held-out test set.
+- On 180 synthetic held-out payment cases, reported a 61.0% recovery rate versus 40.4% for blind retry.
 
-A YOLOv8-based system that detects people and PPE items, including helmets, vests, gloves, boots, and goggles, then checks compliance using rule-based logic.
-
-- Fine-tuned YOLOv8m for PPE detection.
-- Achieved 0.80 mAP@0.5.
-- Includes image and video analysis through a Streamlit interface.
-
-**Stack:** Python, PyTorch, YOLOv8, OpenCV, Streamlit
+**Stack:** Python, scikit-learn, Streamlit, Groq, Razorpay Test Mode
 
 ### [Hybrid RAG System](https://github.com/vanshhh18/hybrid-rag-system)
-**Technical Documentation Assistant**
+**Technical documentation assistant**
 
-Built during my AI internship at DRDO. Combines BM25 keyword search and FAISS semantic search with a LangGraph workflow to retrieve relevant technical documentation and generate grounded responses.
+Combines BM25 keyword retrieval and FAISS semantic search in a LangGraph workflow to generate grounded responses.
 
 **Stack:** Python, LangChain, LangGraph, FAISS, BM25, Groq
 
-### [Lead Generation Agent](https://github.com/vanshhh18/Lead-Generation-Agent)
-**AI-Powered Lead Research Automation**
-
-An n8n workflow that discovers local businesses, extracts contact details, scores leads with an AI agent, and saves qualified results to Google Sheets.
-
-**Stack:** n8n, AI Agents, Overpass API, Web Scraping, Google Sheets
-
 ---
 
-## Experience
+## Technical Skills
 
-**AI System Evaluation Intern | AirDawg Labs**
-- Working on the validation of multimodal AI outputs, including transcription and interview segmentation.
-- Reviewing model predictions against source audio and video to identify errors and improve evaluation quality.
-
-**AI Intern | DEAL, DRDO**
-- Worked on an agentic RAG pipeline for technical documentation.
-- Used hybrid retrieval with BM25 and FAISS, along with LangGraph-based workflows.
-
-**GenAI-Powered Data Analytics | Tata, Forage**
-- Completed a virtual experience focused on AI-assisted data analysis and business reporting.
-
----
-
-## Open Source
-
-I am actively learning through open-source development and working with Python and AI codebases.
-
-- [AgentSwarm Data Tasks](https://github.com/vanshhh18/agentswarm-data-tasks)
-- [OpenMed](https://github.com/vanshhh18/openmed)
-- [Home Assistant LLM Vision](https://github.com/vanshhh18/ha-llmvision)
-
----
-
-## Tech Stack
-
-**Languages:** Python, SQL, JavaScript
-
-**AI / ML:** scikit-learn, PyTorch, NLP, Computer Vision, YOLOv8, Pandas, NumPy
-
-**Generative AI:** LangChain, LangGraph, RAG, FAISS, ChromaDB, Hugging Face, Groq, Prompt Engineering
-
-**Backend and Automation:** FastAPI, SQLAlchemy, n8n, Streamlit
-
-**Tools and Platforms:** Git, GitHub, Docker, PostgreSQL, SQLite, Power BI, VS Code
-
----
+- **Languages:** Python, SQL, JavaScript
+- **AI / ML:** scikit-learn, PyTorch, NLP, speech AI, computer vision, Pandas, NumPy
+- **LLM Systems:** LLM evaluation, benchmark design, prompt engineering, LangChain, LangGraph, RAG, FAISS, ChromaDB, Hugging Face
+- **Backend / Tools:** FastAPI, Streamlit, SQLAlchemy, Docker, Git, GitHub, n8n
 
 ## Education
 
 **B.Tech, Computer Science and Engineering (Data Science)**  
-ABES Engineering College | 2023 - 2027  
+ABES Engineering College | 2023–2027  
 CGPA: 7.12 / 10
 
 ---
 
 <p align="center">
-  <i>Open to AI / ML internships, research opportunities, and collaborative projects.</i>
+  <i>Open to AI evaluation, benchmark engineering, LLM quality, and applied AI opportunities.</i>
 </p>
 
 <p align="center">

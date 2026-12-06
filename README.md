@@ -122,7 +122,7 @@ Combines BM25 keyword retrieval and FAISS semantic search in a LangGraph workflo
 
 **B.Tech, Computer Science and Engineering (Data Science)**  
 ABES Engineering College | 2023–2027  
-CGPA: 7.12 / 10
+CGPA: 7.32 / 10
 
 ---
 

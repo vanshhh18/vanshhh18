@@ -19,21 +19,33 @@ I'm a Computer Science undergraduate focused on evaluating AI systems and buildi
 
 Current interests: LLM evaluation, benchmark design, agent reliability, speech AI, RAG, and multimodal systems.
 
-## Evaluation Experience
+## Internship and Freelance Experience
+
+### Computer Vision Intern · Subk Impact Solutions
+- Engineering prompts for a vision LLM to detect and transcribe agent-customer interviews in field-verification videos,
+with start/end timestamp detection.
+- Building a YOLO/OpenCV people-tracking pipeline with zone-based dwell-time analysis, applied to bakery CCTV to
+analyze cash-counter service time, queues and staff presence through an interactive dashboard.
 
 ### AI Systems Evaluation Intern · AirDawg Labs
-- Authored 19 Terminal-Bench tasks; 9 were accepted after review.
-- Built verifiable test harnesses and correctness/efficiency rubrics for agent tasks.
-- Reviewed task ambiguity, grading reliability, and shortcut solutions; tested tasks against GPT-5.6 and Claude Opus 5.
+- Authored 19 tasks for Terminal-Bench 2.1 and 3, an LLM agent benchmark (9 accepted after review), each with a
+verifiable test harness targeting reasoning gaps in CLI and Linux problem-solving.
+- Designed correctness and efficiency rubrics and revised tasks from reviewer feedback to resolve ambiguity, missing
+information and grading issues.
+- Stress-tested tasks against frontier models (GPT 5.6, Opus 5) to validate difficulty and surface failure modes.
 
 ### AI Evaluation Freelancer · Deccan AI
-- Completed 4 Gemini App Benchmark (GAB) evaluation tasks; all 4 were accepted after quality review.
-- Evaluated multi-turn interactions across two AI models using identical user intents.
-- Assessed instruction fulfilment, response quality, and generated artifacts against task criteria.
+- Completed 4 Gemini App Benchmark (GAB) evaluation tasks, with all 4 accepted after quality review.
+- Evaluated multi-turn interactions across two AI models using identical user intents, assessing instruction fulfilment,
+response quality and generated artifacts.
+- Verified conversation records, generated artifacts and evaluation evidence, documenting key turns and model
+failures.
 
-### AI Intern · DEAL, DRDO
-- Worked on an agentic RAG pipeline for technical documentation.
-- Used hybrid retrieval with BM25 and FAISS, with LangGraph-based workflows.
+### AI Rsearch Intern · DEAL, DRDO
+- Built a production RAG pipeline processing 10,000-100,000 defence-relevant records with intelligent retrieval and
+analysis.
+- Engineered LangGraph agentic workflows for multi-step decisions, improving retrieval accuracy and cutting manual
+intervention.
 
 ---
 
